@@ -26,9 +26,7 @@ A child theme is really important to allow to:
 The CSS file must contain the template name which must match the parent theme name. Once created the folder must be
 uploaded in the wp/content/themes folder. The next step I took was to activate the child theme in the WordPress dashboard, followed by updating the theme. 
 
-When the parent theme is updated automatically the changes in our child theme will remain as is and we should backup the child theme in a case where our site crashes theme fails. 
-
-
+When the parent theme is updated automatically the changes in our child theme will remain as is and we should backup the child theme. If we do ever need to restore our site we are able to use the child theme, but at the same time we should back up the Wordpress root folder as well. 
 
 
 
