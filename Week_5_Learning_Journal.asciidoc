@@ -1,0 +1,34 @@
+During week 5 we covered creating child themes. 
+
+Video references - https://www.wpbeginner.com/wp-themes/how-to-create-a-wordpress-child-theme-video/
+
+Online articles - reddit.com/r/aws/comments/apxvdd/how_to_access_folder_containing_wordpress_on_your/
+
+This article on Reddit answers questions. - How to access a folder containing WordPress on your Lightsail instance.
+I was not sure which folder the WordPress root folder was located in AWS. This helped me understand the file to locate the wp-content 
+folder: /opt/bitnami/apps/wordpress/htdocs/wp-content/themes
+
+The link below guided me to connect to my WordPress root directory. I needed to do this to upload my child theme with a CSS file. 
+
+https://lightsail.aws.amazon.com/ls/docs/en_us/articles/amazon-lightsail-connecting-to-linux-unix-instance-using-sftp#connecting-
+to-linux-unix-instance-using-sftp-prerequisites
+
+The screenshots are attached in learn JCU.
+
+A child theme is really important to allow to:
+
+* Makes my CSS modifications portable and replicable.
+* It keeps my customization separate from the linework parent theme functions.
+* Allow parent themes to be updated without destroying your modifications.
+* Allow you to take advantage of the effort and testing put into the parent theme.
+* This saves on development time.
+
+The CSS file must contain the template name which must match the parent theme name. Once created the folder must be
+uploaded in the wp/content/themes folder. The next step I took was to activate the child theme in the WordPress dashboard, followed by updating the theme. 
+
+When the parent theme is updated automatically the changes in our child theme will remain as is and we should backup the child theme in a case where our site crashes theme fails. 
+
+
+
+
+
