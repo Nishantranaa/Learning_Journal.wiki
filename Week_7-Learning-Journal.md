@@ -52,3 +52,9 @@ echoGlobalA();
 vardump($variable_name) - useful for debugging to see what's in the object. What is currently in and what is being assigned to. 
 
 & (ampersand) is an alias as it points to the same reference. This is good to conserve memory. 
+
+GET requests in PHP should never be used when dealing with sensitive data. Good for viewing resources like a webpage.
+POST is used to manipulate data when you submitting data via an HTML form. When you create new records, can process large amounts of data like uploads. 
+
+HTTP is stateless and it does not remember who you are whilst unless you fire a new request. 
+A session remembers all details in that state.
