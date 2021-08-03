@@ -1,4 +1,4 @@
-During week 6 
+During week 7 
 
 During this week I watched the recorded zoom meeting with one of Linfox's freelancers who will be our client for our second assignment. The following points are what I have derived from this video. 
 
@@ -30,8 +30,25 @@ Dynamic means we use programming to create HTML content.
 
 Link - php.net
 
-Strong typed vs Loosely typed 
+Strongly typed vs Loosely typed - Java is strongly typed once a variable is created it cannot be changed to another data type. This makes it more robust and predictable. A scripting language is loosely typed and can change an int data type to a string by assigning it. eg. int $two = 2;
+int $two = "2"; the $two now becomes a string. 
 
+Global keyword - If a variable is defined in a global scope and is then accessed by a function without defining it as global then it will not reach it. In the function that variable must be defined as global $a;
+
+Example: 
+<?PHP
+$a = 1;
+
+
+function echoGlobalA(){
+global $a; // pass it in as a parameter. 
+echo $a;
+}
+
+echoGlobalA();
+
+?>
  
+vardump($variable_name) - useful for debugging to see what's in the object. What is currently in and what is being assigned to. 
 
-
+& (ampersand) is an alias as it points to the same reference. This is good to conserve memory. 
