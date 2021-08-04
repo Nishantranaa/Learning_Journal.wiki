@@ -11,6 +11,8 @@ For our project, we will be using this to create our very own theme.
 
 Next, we learnt about template files. These are used to generate the pages and can be edited. This includes a header.php, footer.php, sidebar.php and content.php.
 
+
+
 The template hierarchy is below:
 
 ![](https://developer.wordpress.org/files/2014/10/Screenshot-2019-01-23-00.20.04.png)
@@ -32,3 +34,28 @@ https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/ERu
 https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/EWsBE-0w_GNJluJlT6VyS-IBxPRTHP2MG6YPmDRIaIZiwA?e=pnq2AG
 
 https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ec7OHGbECiRFov7Ysf1yT6gBDSOYeGDlp12XP0Qc-6f4jg?e=41Mn3f
+
+During the past weeks, my team has been using WhatsApp to communicate before we migrated to Slack. We find that using Slack will be very helpful in integrating GitHub and Trello in one place. 
+
+We have been using Github to out theme files and Trello to communicate with each other and zoom to host stand up meetings during the lockdown. The links below are our meetings. 
+
+https://youtu.be/85wAu8k7FZY
+Second meeting --> https://vimeo.com/582702160
+
+The link below is our slack channel.
+
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/EUxKbfGOgLpBma3b1kZAV4gBtiLv2gqd74tzJu0mtLb64A?e=usS1I2
+
+Communication in-group is very important and these platforms help us keep updated and must be attended to daily. 
+
+Week 9 Lecture - 
+
+This week I learnt about SAAS. The basic overview of how SAAS and CSS compare. I have installed PHP Storm and ran a very simple SAAS code.  
+
+A read on SAAS was very helpful to build my knowledge - https://sass-lang.com/guide 
+
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/ERnAo6N5EElAvBG_UBV8I24BEdHOT8Bw4hoVkVWKfB5x5A?e=VtyHaV
+
+The challenge I faced was running the code and figured out what the file extension for SAAS is .scss
+In the next few weeks, I will watch a few tutorials on how to use SAAS and hopefully will be able to use in our project. 
+
