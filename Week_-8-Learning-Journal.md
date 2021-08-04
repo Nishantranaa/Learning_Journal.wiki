@@ -23,5 +23,9 @@ I came across templetoaster which is a WYSIWYG editor which has the feature to c
 
 The screenshots below are screenshots of installing WordPress using DigitalOcean via telnet.
 
+![](https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ebgz5873CRBGpoztJ481aqMB2_6pRUwUHgzuaqqpKS_7XA?e=I2zhB9)
+
+
+
 
 
