@@ -11,10 +11,17 @@ For our project, we will be using this to create our very own theme.
 
 Next, we learnt about template files. These are used to generate the pages and can be edited. This includes a header.php, footer.php, sidebar.php and content.php.
 
-The template hierarchy below:
+The template hierarchy is below:
 
 ![](https://developer.wordpress.org/files/2014/10/Screenshot-2019-01-23-00.20.04.png)
 
 I learnt that WordPress uses the query string to decide which template or set of templates should be used to display the page. 
 
 The query string is information that is contained in the link to each part of your website. It comes after the initial question mark and may contain a number of parameters separated by ampersands.
+
+I came across templetoaster which is a WYSIWYG editor which has the feature to create a theme from scratch but with an editor. This is good for those who don't want to code but in our case, I will stick to using underscores. 
+
+The screenshots below are screenshots of installing WordPress using DigitalOcean via telnet.
+
+
+
