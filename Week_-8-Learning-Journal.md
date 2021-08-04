@@ -23,9 +23,12 @@ I came across templetoaster which is a WYSIWYG editor which has the feature to c
 
 The screenshots below are screenshots of installing WordPress using DigitalOcean via telnet.
 
-![](https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ebgz5873CRBGpoztJ481aqMB2_6pRUwUHgzuaqqpKS_7XA?e=I2zhB9)
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ebgz5873CRBGpoztJ481aqMB2_6pRUwUHgzuaqqpKS_7XA?e=I2zhB9
 
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Efm0pwjODsBNpaQyrOgA2BgBAuimlJd0IRCIeCF2JK3yWw?e=H9ErMp
 
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/ERucTVOu2YtLkR8AOHUTpbwBHw4mfe617nyLDz79oSx_ag?e=mts6rQ
 
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/EWsBE-0w_GNJluJlT6VyS-IBxPRTHP2MG6YPmDRIaIZiwA?e=pnq2AG
 
-
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ec7OHGbECiRFov7Ysf1yT6gBDSOYeGDlp12XP0Qc-6f4jg?e=41Mn3f
