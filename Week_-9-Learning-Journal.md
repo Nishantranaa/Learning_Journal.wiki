@@ -3,6 +3,7 @@ Week 9 Lecture -
 During this weeks class I learnt on the fundamentals of SAAS.
 
 First read on SAAS was very helpful to build my knowledge - https://sass-lang.com/guide
+Next I watched these 5 mins video on YouTube Parts 1 - 6 - https://www.youtube.com/watch?v=ok3y4E5NEmw
 
 Before installing SASS I have to learn on how to install it as an application. Starting with an open source application was a wiser choice. I used Scout-App (Free, Open Source) Windows Linux Mac. 
 Link to scout app - https://scout-app.io/
