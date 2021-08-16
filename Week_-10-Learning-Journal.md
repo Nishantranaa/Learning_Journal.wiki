@@ -1,4 +1,6 @@
-Welcome to my final weeks learning journal. This week we learnt all about maintaining our website to make it better secure on the web. We had to do our own reading and understand common security breaches. This would help use think of  ways we can better secure our WordPress site. 
+Welcome to my final weeks learning journal. There are two sections to this weeks learning journal. First part is my learning and experience on WordPress Security. The second is group work process in week 10. 
+
+This weeks class we learnt all about maintaining our website to make it better secure on the web. We had to do our own reading and understand common security breaches. This would help use think of  ways we can better secure our WordPress site. 
 
 WordPress sites are breached because there could be a security vulnerability on their hosting platform or using a nulled WordPress theme which has malicious code implemented. There website plugins have been outdated or they do not frequently update the WordPress when a new version has been released. This is where the maintenance comes into play in helping keep the website more secure.
  
@@ -63,6 +65,10 @@ Containment - Minimize the amount of damage that can be done in the event that 
 Preparation and knowledge - Keep backups and know the state of your website installation at regular intervals; have a backup and recovery plan.
 
 Trusted Source - Do not get plugins/themes from untrusted sources; only use official repositories or well known companies.
+
+---------------------------------------------------------------------------------------------------------------------
+Group Work Week 10
+
 
 Reference 
 
