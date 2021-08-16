@@ -31,7 +31,7 @@ Cross-Site Scripting (XSS)
 
 Cross-site scripting targets the users of a site instead of the web application itself. The malicious hacker inserts a piece of code into a vulnerable website, which is then executed by the website’s visitor. The code can compromise the user’s accounts, activate Trojan horses or modify the website’s content to trick the user into giving out private information.
 
-How can we do to protect our website?
+How can we protect our website?
 
 To protect your website against XSS attacks by setting up a web application firewall (WAF).
 
@@ -40,13 +40,13 @@ The SQL injection method is the most popular practice used by cyber criminals in
 
 The injection attack methods target the website and the server’s database directly. When executed, the attacker inserts a piece of code that reveals hidden data and user inputs, enables data modification and generally compromises the application.
 
-How can we do to protect our website?
+How can we protect our website?
 
 Protecting your website against injection-based attacks mainly comes down to how well you’ve built your codebase. For example, the number one way to mitigate a SQL injection risk is to always use parameterized statements where available, among other methods. Furthermore, you can consider using a third-party authentication workflow to out-source your database protection.
 
 Cross-Site Request Forgery (CSRF) - forces an end user to execute unwanted actions on a web application in which they're currently authenticated. CSRF attacks specifically target state-changing requests, not theft of data, since the attacker has no way to see the response to the forged request.
 
-How can we do to protect our website?
+How can we protect our website?
 
 It is strongly recommended to research if the framework you are using has an option to achieve CSRF protection by default before trying to build your custom token generating system. For example, .NET has built-in protection that adds a token to CSRF vulnerable resources. https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
 
