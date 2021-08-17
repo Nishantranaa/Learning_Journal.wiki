@@ -69,7 +69,14 @@ Trusted Source - Do not get plugins/themes from untrusted sources; only use off
 ---------------------------------------------------------------------------------------------------------------------
 Group Work Week 10
 
-In this week we updated our content for the website. I managed to contact Jay and delegated a few tasks to him. 
+In this week we updated our content for the website. I managed to contact Jay and delegated a few tasks to him. On Tuesday 10/08/21 I zoomed Davide and he helped me to setup Linux as a virtual box, I was able to then Setup WordPress. On Friday we meet in the library and  had a standup meeting (link attached below). We discussed on our websites content and showed our progress. The images below are the process in collaboration and standup meeting.
+
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/EdYoSQtl2BlKrI_9OwOrOg8BrHY1SStgYKJ_1gV_jB4d7g?e=zONMuu
+
+https://myjcuedu-my.sharepoint.com/:i:/g/personal/nishant_rana_my_jcu_edu_au/Ed9fKKXSRHlEsvgXcsTPQGIBoWmTEUC4JAH0L7k6CfapsA?e=J2q8Ps
+
+I came across a website reference which I feel is one we can use for ideation. - https://workingmouse.com.au/software-development/ - and shared this with the team for their feedback.
+ 
 
 Reference 
 
