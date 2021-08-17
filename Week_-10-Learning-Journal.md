@@ -69,6 +69,7 @@ Trusted Source - Do not get plugins/themes from untrusted sources; only use off
 ---------------------------------------------------------------------------------------------------------------------
 Group Work Week 10
 
+In this week we updated our content for the website. I managed to contact Jay and delegated a few tasks to him. 
 
 Reference 
 
@@ -78,3 +79,5 @@ https://en-au.wordpress.org/about/security/
 https://owasp.org/www-community/attacks/csrf
 https://support.f5.com/csp/article/K11930
 https://www.codeinwp.com/blog/secure-your-wordpress-website/
+
+
